@@ -41,7 +41,8 @@ h1, h2, h3 { line-height: 1.2; }
 
 .hero {
   padding: 64px 0;
-  background: #f6f6f6;
+  background: pink;
+
 }
 
 .hero .container {
