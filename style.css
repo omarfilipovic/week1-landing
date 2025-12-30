@@ -5,7 +5,11 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.5;
   color: #222;
+  font-size: 16px;  
 }
+
+h1, h2, h3 { line-height: 1.2; }
+  p { margin: 0 0 12px; }
 
 .container {
   max-width: 1000px;
@@ -36,7 +40,12 @@ body {
 }
 
 .hero {
-  padding: 48px 0;
+  padding: 64px 0;
+  background: #f6f6f6;
+}
+
+.hero .container {
+  max-width: 800px;
 }
 
 .section {
@@ -71,4 +80,16 @@ body {
 .footer {
   padding: 24px 0;
   border-top: 1px solid #ddd;
+}
+
+.nav-links a {
+  margin-left: 12px;
+  text-decoration: none;
+  color: #333;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: #eee;
 }
